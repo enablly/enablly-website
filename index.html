@@ -1,604 +1,314 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enablly — AI Automation Specialists, Embedded in Your Team</title>
-  <meta name="description" content="Enablly is an AI automation specialist team that works inside your company, finds the repetitive manual work, and builds small AI tools that take it off your team's plate." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <script>
-    (function () {
-      var saved = localStorage.getItem("enablly-theme");
-      var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
-    })();
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enablly — Missed-Call Text-Back for Home Services &amp; Clinics</title>
+<meta name="description" content="Every missed call gets an instant text back, so a customer who couldn't reach you doesn't call your competitor. Set up for plumbers, HVAC, electricians, dental and aesthetic clinics.">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>Enablly</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#use-cases">Use cases</a>
-        <a href="how-it-works.html">How it works</a>
-        <a href="#tools">Tools</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="nav-actions">
-        <a href="#contact" class="btn btn-primary" data-cta>Book a scoping call</a>
-        <button id="theme-toggle" class="theme-toggle" type="button">Light mode</button>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">enablly<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="fde.html">FDE</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-sm" href="mailto:chris@sales.enablly.com">Email us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Missed-call text-back</p>
+        <h1>You miss the call. We text them back in seconds.</h1>
+        <p class="lead">When a customer calls and nobody can pick up, they usually ring the next business on the list. Enablly sets up an instant, automatic text-back on your existing phone number — so the conversation starts anyway, and the job stays yours to win.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="mailto:chris@sales.enablly.com?subject=Missed-call%20text-back%20enquiry">Email chris@sales.enablly.com</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="hero-note">One service, one point of contact, set up on the number you already use.</p>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <!-- Animated sequence, 8s loop: incoming call → missed → instant text-back → booked job -->
+        <svg viewBox="0 0 360 260" role="img" aria-label="Animation: a phone call comes in, is missed, an automatic text goes back, and the job gets booked on a calendar" width="100%">
+          <!-- Stage 1: incoming call -->
+          <g class="hero-stage s1">
+            <circle class="wave" cx="60" cy="62" r="26" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+            <circle class="wave w2" cx="60" cy="62" r="26" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+            <g class="phone-ring">
+              <path d="M45 50c0 18 14 32 32 32l4-10-13-6-5 5c-6-3-10-7-13-13l5-5-6-13z" fill="#2dd4bf"/>
+            </g>
+            <text x="102" y="58" fill="#e8eef5" font-size="15" font-weight="700">New call coming in…</text>
+            <text x="102" y="78" fill="#9db0c3" font-size="12">Customer needs help now</text>
+          </g>
+          <!-- Stage 2: missed -->
+          <g class="hero-stage s2">
+            <circle cx="60" cy="130" r="17" fill="#f87171"/>
+            <path d="M52 122l16 16M68 122l-16 16" stroke="#0b0f14" stroke-width="4" stroke-linecap="round"/>
+            <text x="102" y="126" fill="#e8eef5" font-size="15" font-weight="700">Nobody could pick up</text>
+            <text x="102" y="146" fill="#9db0c3" font-size="12">On a job, with a patient, after hours</text>
+          </g>
+          <!-- Stage 3: instant text-back -->
+          <g class="hero-stage s3">
+            <rect x="42" y="168" width="230" height="42" rx="14" fill="#182435" stroke="#223146"/>
+            <text x="58" y="186" fill="#e8eef5" font-size="12" font-weight="700">Enablly text-back</text>
+            <text x="58" y="202" fill="#9db0c3" font-size="11">"Sorry we missed you — how can we help?"</text>
+            <g class="typing">
+              <circle cx="292" cy="189" r="3.5" fill="#2dd4bf"/>
+              <circle cx="304" cy="189" r="3.5" fill="#2dd4bf"/>
+              <circle cx="316" cy="189" r="3.5" fill="#2dd4bf"/>
+            </g>
+          </g>
+          <!-- Stage 4: booked -->
+          <g class="hero-stage s4">
+            <rect x="42" y="222" width="34" height="30" rx="5" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+            <path d="M42 232h34M52 218v8M66 218v8" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="hero-check" d="M51 242l6 6 11-12" fill="none" stroke="#2dd4bf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="92" y="243" fill="#e8eef5" font-size="15" font-weight="700">Job booked</text>
+          </g>
+        </svg>
+        <figcaption>
+          <span><b>1</b> Call comes in</span>
+          <span><b>2</b> It's missed</span>
+          <span><b>3</b> Text goes back instantly</span>
+          <span><b>4</b> Job gets booked</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Set up once. It runs on every call you can't take.</h2>
+      <div class="grid grid-3" style="margin-top:34px">
+        <div class="card reveal">
+          <span class="step-num">1</span>
+          <div class="icon-badge">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="wave" cx="20" cy="20" r="10" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+              <path d="M14 14c0 7 5 12 12 12l2-5-6-3-2 2c-2-1-3-2-4-4l2-2-3-6z" fill="#2dd4bf" transform="translate(-1,-1) scale(.95)"/>
+            </svg>
+          </div>
+          <h3>We connect your number</h3>
+          <p class="muted">We set the text-back up on your existing business number. No new phone system, no app for your customers to install, nothing for your team to learn.</p>
+        </div>
+        <div class="card reveal">
+          <span class="step-num">2</span>
+          <div class="icon-badge">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <rect x="5" y="8" width="30" height="20" rx="8" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+              <path d="M13 28l-2 7 9-7" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-linejoin="round"/>
+              <g class="typing">
+                <circle cx="14" cy="18" r="2.4" fill="#2dd4bf"/>
+                <circle cx="20" cy="18" r="2.4" fill="#2dd4bf"/>
+                <circle cx="26" cy="18" r="2.4" fill="#2dd4bf"/>
+              </g>
+            </svg>
+          </div>
+          <h3>A missed call triggers a text</h3>
+          <p class="muted">The moment a call goes unanswered, the caller gets a friendly text from your number, written in your words: sorry we missed you, how can we help?</p>
+        </div>
+        <div class="card reveal">
+          <span class="step-num">3</span>
+          <div class="icon-badge">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <rect x="7" y="9" width="26" height="24" rx="4" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+              <path d="M7 17h26M14 5v7M26 5v7" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M14 26l4 4 8-8" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>You pick up the conversation</h3>
+          <p class="muted">Replies land where you already work, so you or your team can quote, book and follow up — while the customer is still deciding, not after they've moved on.</p>
+        </div>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <!-- Full-Viewport Hero with 24 Use-Case Tabs & Stage -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div>
-          <h1>AI automation specialists, embedded in your team.</h1>
-          <p class="hero-sub">Enablly works inside your company, finds the repetitive manual work your team does every day, and builds small, focused AI tools that take it off their plate — so people get time back for the work that actually needs a human.</p>
-          <div class="hero-ctas">
-            <a href="#contact" class="btn btn-primary" data-cta>Book a scoping call</a>
-            <a href="#use-cases" class="btn btn-secondary">See what we automate</a>
+  <!-- WHO IT'S FOR -->
+  <section class="section-alt">
+    <div class="wrap">
+      <p class="eyebrow">Who it's for</p>
+      <h2>Businesses whose phone rings when their hands are full</h2>
+      <div class="grid grid-2" style="margin-top:34px">
+        <div class="card reveal">
+          <div class="icon-badge">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <path class="floaty" d="M9 31V17l11-8 11 8v14h-8V21H17v10z" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
           </div>
+          <h3>Home services</h3>
+          <p class="muted">Plumbers, HVAC technicians and electricians. You're under a sink, up a ladder or in a roof space when the phone rings — and a burst pipe or a dead air-conditioner won't wait for a callback. The text-back holds the customer until you're back at the phone.</p>
         </div>
-
-        <div id="use-cases" class="hero-showcase">
-          <div class="uc-tabs-bar" role="tablist" aria-label="AI automation use cases">
-            <!-- Creative (#8b5cf6) -->
-            <button class="uc-tab" type="button" role="tab" aria-selected="true" data-slug="graphic-design" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-graphic-design.svg" data-title="AI Automation for Graphic Design" data-desc="Briefs in, on-brand designs out — without the blank-canvas hours.">Design</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="video-creation" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-video-creation.svg" data-title="AI Automation for Video Creation" data-desc="Raw clips in, captioned, sized, ready-to-post videos out.">Video</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="content-creation" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-content-creation.svg" data-title="AI Automation for Content Creation" data-desc="One idea becomes a week of on-brand content.">Content</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="social-media" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-social-media.svg" data-title="AI Automation for Social Media" data-desc="A month of posts, drafted, designed and scheduled.">Social</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="presentations-and-decks" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-presentations-and-decks.svg" data-title="AI Automation for Presentations &amp; Decks" data-desc="Bullet points in, a polished deck out.">Decks</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="product-photos-and-images" data-category="Creative" data-accent="#8b5cf6" data-anim="assets/anim/fde-product-photos-and-images.svg" data-title="AI Automation for Product Photos &amp; Images" data-desc="Phone photos become clean, listing-ready product images.">Photos</button>
-
-            <!-- Marketing & Sales (#3b82f6) -->
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="seo" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-seo.svg" data-title="AI Automation for SEO" data-desc="Research, briefs and drafts that used to take days, done in hours.">SEO</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="paid-ads" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-paid-ads.svg" data-title="AI Automation for Paid Ads" data-desc="Variants, checks and reports handled — you keep the decisions.">Ads</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="email-campaigns" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-email-campaigns.svg" data-title="AI Automation for Email Campaigns" data-desc="Segments, drafts and sends prepared for your approval.">Email</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="lead-research" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-lead-research.svg" data-title="AI Automation for Lead Research" data-desc="Lists of the right companies and people, built for you.">Leads</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="crm-cleanup-and-updates" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-crm-cleanup-and-updates.svg" data-title="AI Automation for CRM Cleanup &amp; Updates" data-desc="Duplicates merged, gaps filled, records kept current.">CRM</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="proposals-and-quotations" data-category="Marketing &amp; Sales" data-accent="#3b82f6" data-anim="assets/anim/fde-proposals-and-quotations.svg" data-title="AI Automation for Proposals &amp; Quotations" data-desc="Client-ready proposals drafted from your own templates.">Proposals</button>
-
-            <!-- Operations (#14b8a6) -->
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="team-management" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-team-management.svg" data-title="AI Automation for Team Management" data-desc="Tasks assigned, chased and summarised without the nagging.">Team</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="reporting-and-dashboards" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-reporting-and-dashboards.svg" data-title="AI Automation for Reporting &amp; Dashboards" data-desc="Numbers pulled, charts built, story explained — automatically.">Reports</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="spreadsheets-and-data" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-spreadsheets-and-data.svg" data-title="AI Automation for Spreadsheets &amp; Data" data-desc="Messy sheets cleaned, matched and kept up to date.">Sheets</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="meetings" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-meetings.svg" data-title="AI Automation for Meetings" data-desc="Recordings turned into notes, decisions and follow-ups.">Meetings</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="customer-support" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-customer-support.svg" data-title="AI Automation for Customer Support" data-desc="Common questions answered instantly; tricky ones routed to a human.">Support</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="documents-and-invoices" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-documents-and-invoices.svg" data-title="AI Automation for Documents &amp; Invoices" data-desc="Documents read, checked and filed without manual data entry.">Docs</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="research-and-market-intel" data-category="Operations" data-accent="#14b8a6" data-anim="assets/anim/fde-research-and-market-intel.svg" data-title="AI Automation for Research &amp; Market Intel" data-desc="Competitors and markets watched, briefed to you weekly.">Research</button>
-
-            <!-- Back Office (#f59e0b) -->
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="recruitment" data-category="Back Office" data-accent="#f59e0b" data-anim="assets/anim/fde-recruitment.svg" data-title="AI Automation for Recruitment" data-desc="CVs screened and shortlists prepared for your interviews.">Hiring</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="onboarding-and-training" data-category="Back Office" data-accent="#f59e0b" data-anim="assets/anim/fde-onboarding-and-training.svg" data-title="AI Automation for Onboarding &amp; Training" data-desc="New hires set up, trained and ready on day one.">Onboarding</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="finance-admin" data-category="Back Office" data-accent="#f59e0b" data-anim="assets/anim/fde-finance-admin.svg" data-title="AI Automation for Finance Admin" data-desc="Receipts, invoices and records matched and reconciled.">Finance</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="translation-and-localisation" data-category="Back Office" data-accent="#f59e0b" data-anim="assets/anim/fde-translation-and-localisation.svg" data-title="AI Automation for Translation &amp; Localisation" data-desc="Content translated and adapted for every market you serve.">Translation</button>
-            <button class="uc-tab" type="button" role="tab" aria-selected="false" data-slug="online-store-ops" data-category="Back Office" data-accent="#f59e0b" data-anim="assets/anim/fde-online-store-ops.svg" data-title="AI Automation for Online Store Ops" data-desc="Listings, stock and orders kept in sync across your store.">Store</button>
+        <div class="card reveal">
+          <div class="icon-badge">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="13" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+              <path d="M20 13v14M13 20h14" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+            </svg>
           </div>
+          <h3>Clinics</h3>
+          <p class="muted">Dental and aesthetic clinics. Front desks get swamped at exactly the moments patients call — during treatments and at opening time. An instant text keeps the enquiry warm and gives the patient a way to ask about appointments without sitting on hold.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-          <div id="hero-stage-card" class="hero-stage-card" style="--card-accent: #8b5cf6;">
-            <div id="hero-stage-anim" class="hero-stage-anim"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="100%" height="100%" role="img" aria-labelledby="svg-title svg-desc">
-  <title id="svg-title">AI Automation for Graphic Design</title>
-  <desc id="svg-desc">Seven-stage fan-out workflow for graphic design automation: a brief lands via form submit and Zapier, brand kit assets load from Google Drive, Adobe Firefly and Midjourney generate concepts via API call, a Make scenario builds the layout in Canva or Figma, five size variants fan out via auto-resize, a designer picks the winner, and the export pack lands in a Google Drive folder.</desc>
-
-  <style>
-    svg {
-      --bg: transparent;
-      --surface: rgba(139, 92, 246, 0.06);
-      --ink: #18181b;
-      --muted: #71717a;
-      --line: rgba(113, 113, 122, 0.32);
-      --accent: #8b5cf6;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-    }
-
-    .title-main { font-size: 14px; font-weight: 700; fill: var(--ink); letter-spacing: -0.02em; }
-    .method-text { font-size: 7.8px; font-weight: 600; fill: var(--muted); }
-    .stage-num { font-size: 7.5px; font-weight: 700; fill: var(--accent); letter-spacing: 0.04em; }
-    .stage-title { font-size: 10px; font-weight: 700; fill: var(--ink); }
-    .stage-copy { font-size: 7.6px; fill: var(--muted); }
-    .brand-text { font-size: 7.5px; font-weight: 600; fill: var(--ink); }
-    .chip-text { font-size: 7px; font-weight: 600; fill: var(--ink); }
-    .chip-text-accent { font-size: 7px; font-weight: 700; fill: var(--accent); }
-    .variant-label { font-size: 7.4px; font-weight: 700; fill: var(--ink); }
-
-    .card-bg { fill: var(--surface); stroke: var(--line); stroke-width: 1.1; }
-    .variant-card { fill: var(--surface); stroke: var(--accent); stroke-opacity: 0.45; stroke-width: 1; }
-    .chip-bg { fill: var(--surface); stroke: var(--line); stroke-width: 0.85; }
-    .ai-badge .chip-bg { stroke: var(--accent); stroke-opacity: 0.55; }
-    .node { transform-box: fill-box; transform-origin: center; }
-
-    .flow-path {
-      fill: none;
-      stroke: var(--line);
-      stroke-width: 1.4;
-      stroke-linecap: round;
-      stroke-dasharray: 4 4;
-      animation: dashFlow 1s linear infinite;
-    }
-    .flow-accent {
-      stroke: var(--accent);
-      stroke-opacity: 0.55;
-    }
-    @keyframes dashFlow {
-      from { stroke-dashoffset: 16; }
-      to { stroke-dashoffset: 0; }
-    }
-
-    /* Travelling Packets */
-    .packet { fill: var(--accent); opacity: 0; }
-    .p-12 { offset-path: path("M 86 156 L 86 208"); animation: p12 9s linear infinite; }
-    .p-23 { offset-path: path("M 156 248 C 178 248, 174 110, 196 110"); animation: p23 9s linear infinite; }
-    .p-34 { offset-path: path("M 276 166 L 276 208"); animation: p34 9s linear infinite; }
-    .p-45a { offset-path: path("M 356 248 C 392 248, 396 66, 434 66"); animation: p45 9s linear infinite; }
-    .p-45b { offset-path: path("M 356 248 C 396 248, 404 126, 434 126"); animation: p45 9s linear infinite; }
-    .p-45c { offset-path: path("M 356 248 C 406 248, 424 190, 480 190"); animation: p45 9s linear infinite; }
-    .p-56 { offset-path: path("M 480 210 C 420 270, 390 340, 364 354"); animation: p56 9s linear infinite; }
-    .p-67 { offset-path: path("M 364 356 L 472 356"); animation: p67 9s linear infinite; }
-
-    @keyframes p12 { 0%, 8% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 18% { offset-distance: 100%; opacity: 1; } 20%, 100% { offset-distance: 100%; opacity: 0; } }
-    @keyframes p23 { 0%, 22% { offset-distance: 0%; opacity: 0; } 24% { opacity: 1; } 32% { offset-distance: 100%; opacity: 1; } 34%, 100% { offset-distance: 100%; opacity: 0; } }
-    @keyframes p34 { 0%, 38% { offset-distance: 0%; opacity: 0; } 40% { opacity: 1; } 47% { offset-distance: 100%; opacity: 1; } 49%, 100% { offset-distance: 100%; opacity: 0; } }
-    @keyframes p45 { 0%, 52% { offset-distance: 0%; opacity: 0; } 54% { opacity: 1; } 63% { offset-distance: 100%; opacity: 1; } 65%, 100% { offset-distance: 100%; opacity: 0; } }
-    @keyframes p56 { 0%, 67% { offset-distance: 0%; opacity: 0; } 69% { opacity: 1; } 77% { offset-distance: 100%; opacity: 1; } 79%, 100% { offset-distance: 100%; opacity: 0; } }
-    @keyframes p67 { 0%, 80% { offset-distance: 0%; opacity: 0; } 82% { opacity: 1; } 89% { offset-distance: 100%; opacity: 1; } 91%, 100% { offset-distance: 100%; opacity: 0; } }
-
-    /* Sequential Stage Lighting */
-    .highlight-ring { fill: none; stroke: var(--accent); stroke-width: 1.8; opacity: 0; }
-    #stage-1 .highlight-ring { animation: lit1 9s ease-in-out infinite; }
-    #stage-2 .highlight-ring { animation: lit2 9s ease-in-out infinite; }
-    #stage-3 .highlight-ring { animation: lit3 9s ease-in-out infinite; }
-    #stage-4 .highlight-ring { animation: lit4 9s ease-in-out infinite; }
-    #stage-5 .highlight-ring { animation: lit5 9s ease-in-out infinite; }
-    #stage-6 .highlight-ring { animation: lit6 9s ease-in-out infinite; }
-    #stage-7 .highlight-ring { animation: lit7 9s ease-in-out infinite; }
-
-    @keyframes lit1 { 0%, 96%, 100% { opacity: 0.2; } 3%, 12% { opacity: 1; } 16% { opacity: 0.25; } }
-    @keyframes lit2 { 0%, 14% { opacity: 0; } 18%, 27% { opacity: 1; } 31%, 95% { opacity: 0.25; } 100% { opacity: 0; } }
-    @keyframes lit3 { 0%, 28% { opacity: 0; } 32%, 42% { opacity: 1; } 46%, 95% { opacity: 0.25; } 100% { opacity: 0; } }
-    @keyframes lit4 { 0%, 43% { opacity: 0; } 47%, 56% { opacity: 1; } 60%, 95% { opacity: 0.25; } 100% { opacity: 0; } }
-    @keyframes lit5 { 0%, 56% { opacity: 0; } 60%, 71% { opacity: 1; } 75%, 95% { opacity: 0.25; } 100% { opacity: 0; } }
-    @keyframes lit6 { 0%, 71% { opacity: 0; } 75%, 83% { opacity: 1; } 87%, 95% { opacity: 0.25; } 100% { opacity: 0; } }
-    @keyframes lit7 { 0%, 84% { opacity: 0; } 88%, 96% { opacity: 1; } 100% { opacity: 0; } }
-
-    .ai-pulse { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: aiPulse 1.5s ease-in-out infinite; }
-    @keyframes aiPulse { 0%, 100% { opacity: 0.45; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.25); } }
-
-    /* Stage 1: Brief lines typing in */
-    .brief-l1, .brief-l2, .brief-l3 { transform-box: fill-box; transform-origin: left center; }
-    .brief-l1 { animation: bl1 9s ease-out infinite; }
-    .brief-l2 { animation: bl2 9s ease-out infinite; }
-    .brief-l3 { animation: bl3 9s ease-out infinite; }
-    @keyframes bl1 { 0%, 96%, 100% { transform: scaleX(0.1); opacity: 0.25; } 4%, 92% { transform: scaleX(1); opacity: 0.95; } }
-    @keyframes bl2 { 0%, 3%, 96%, 100% { transform: scaleX(0.1); opacity: 0.25; } 7%, 92% { transform: scaleX(1); opacity: 0.8; } }
-    @keyframes bl3 { 0%, 6%, 96%, 100% { transform: scaleX(0.1); opacity: 0.25; } 10%, 92% { transform: scaleX(1); opacity: 0.9; } }
-
-    /* Stage 2: Swatches pop in + font line */
-    .sw-1, .sw-2, .sw-3 { transform-box: fill-box; transform-origin: center; }
-    .sw-1 { animation: swPop1 9s ease-out infinite; }
-    .sw-2 { animation: swPop2 9s ease-out infinite; }
-    .sw-3 { animation: swPop3 9s ease-out infinite; }
-    .font-line { transform-box: fill-box; transform-origin: left center; animation: flDraw 9s ease-out infinite; }
-    @keyframes swPop1 { 0%, 16% { transform: scale(0.4); opacity: 0.2; } 20%, 94% { transform: scale(1); opacity: 1; } 98%, 100% { transform: scale(0.4); opacity: 0.2; } }
-    @keyframes swPop2 { 0%, 19% { transform: scale(0.4); opacity: 0.2; } 23%, 94% { transform: scale(1); opacity: 0.7; } 98%, 100% { transform: scale(0.4); opacity: 0.2; } }
-    @keyframes swPop3 { 0%, 22% { transform: scale(0.4); opacity: 0.2; } 26%, 94% { transform: scale(1); opacity: 0.85; } 98%, 100% { transform: scale(0.4); opacity: 0.2; } }
-    @keyframes flDraw { 0%, 23% { transform: scaleX(0.1); opacity: 0.2; } 28%, 94% { transform: scaleX(1); opacity: 0.9; } 98%, 100% { transform: scaleX(0.1); opacity: 0.2; } }
-
-    /* Stage 3: Three image frames sketch/draw themselves */
-    .frm-1 { stroke-dasharray: 84; stroke-dashoffset: 84; animation: frmD1 9s ease-out infinite; }
-    .frm-2 { stroke-dasharray: 84; stroke-dashoffset: 84; animation: frmD2 9s ease-out infinite; }
-    .frm-3 { stroke-dasharray: 84; stroke-dashoffset: 84; animation: frmD3 9s ease-out infinite; }
-    @keyframes frmD1 { 0%, 30% { stroke-dashoffset: 84; } 36%, 94% { stroke-dashoffset: 0; } 98%, 100% { stroke-dashoffset: 84; } }
-    @keyframes frmD2 { 0%, 33% { stroke-dashoffset: 84; } 39%, 94% { stroke-dashoffset: 0; } 98%, 100% { stroke-dashoffset: 84; } }
-    @keyframes frmD3 { 0%, 36% { stroke-dashoffset: 84; } 42%, 94% { stroke-dashoffset: 0; } 98%, 100% { stroke-dashoffset: 84; } }
-
-    /* Stage 4: Layout blocks snap into a grid */
-    .grid-b1 { animation: gb1 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-    .grid-b2 { animation: gb2 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-    .grid-b3 { animation: gb3 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-    @keyframes gb1 { 0%, 45% { transform: translate(-6px, -4px); opacity: 0.25; } 51%, 94% { transform: translate(0, 0); opacity: 0.9; } 98%, 100% { transform: translate(-6px, -4px); opacity: 0.25; } }
-    @keyframes gb2 { 0%, 47% { transform: translate(6px, -4px); opacity: 0.25; } 53%, 94% { transform: translate(0, 0); opacity: 0.85; } 98%, 100% { transform: translate(6px, -4px); opacity: 0.25; } }
-    @keyframes gb3 { 0%, 49% { transform: translate(0, 5px); opacity: 0.25; } 55%, 94% { transform: translate(0, 0); opacity: 0.95; } 98%, 100% { transform: translate(0, 5px); opacity: 0.25; } }
-
-    /* Stage 5: Mini variant layouts rescaling */
-    .var-box { transform-box: fill-box; transform-origin: center; animation: varScale 9s ease-out infinite; }
-    @keyframes varScale { 0%, 58% { transform: scale(0.55); opacity: 0.3; } 65%, 94% { transform: scale(1); opacity: 0.9; } 98%, 100% { transform: scale(0.55); opacity: 0.3; } }
-
-    /* Stage 6: Tick draws itself on chosen card */
-    .pick-tick { stroke-dasharray: 16; stroke-dashoffset: 16; animation: pickDraw 9s ease-out infinite; }
-    @keyframes pickDraw { 0%, 74% { stroke-dashoffset: 16; } 80%, 94% { stroke-dashoffset: 0; } 98%, 100% { stroke-dashoffset: 16; } }
-
-    /* Stage 7: Export pack assembles with tick */
-    .pack-tile { animation: packIn 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-    .pack-tick { stroke-dasharray: 16; stroke-dashoffset: 16; animation: packTick 9s ease-out infinite; }
-    @keyframes packIn { 0%, 84% { transform: translateX(-8px); opacity: 0.2; } 90%, 96% { transform: translateX(0); opacity: 1; } 99%, 100% { transform: translateX(-8px); opacity: 0.2; } }
-    @keyframes packTick { 0%, 87% { stroke-dashoffset: 16; } 92%, 96% { stroke-dashoffset: 0; } 99%, 100% { stroke-dashoffset: 16; } }
-  </style>
-
-  <defs>
-    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="0.75" fill="var(--line)" opacity="0.5" />
-    </pattern>
-  </defs>
-
-  <rect x="0" y="0" width="640" height="400" fill="url(#dot-grid)" opacity="0.45" />
-
-  <!-- Header -->
-  <g id="header">
-    <circle cx="20" cy="23" r="3.8" fill="var(--accent)" />
-    <text x="30" y="27" class="title-main">AI Automation for Graphic Design</text>
-    <rect x="466" y="13" width="158" height="20" rx="10" class="chip-bg" />
-    <circle cx="477" cy="23" r="2.2" fill="var(--accent)" />
-    <text x="484" y="26" class="method-text">Forward-deployed · Embedded</text>
-  </g>
-
-  <!-- Flow Paths -->
-  <g id="flow-paths">
-    <!-- 1 -> 2 -->
-    <path class="flow-path flow-accent" d="M 86 156 L 86 208" />
-    <!-- 2 -> 3 -->
-    <path class="flow-path" d="M 156 248 C 178 248, 174 110, 196 110" />
-    <!-- 3 -> 4 -->
-    <path class="flow-path" d="M 276 166 L 276 208" />
-    <!-- 4 -> 5 FAN-OUT (five paths) -->
-    <path class="flow-path flow-accent" d="M 356 248 C 392 248, 396 66, 434 66" />
-    <path class="flow-path flow-accent" d="M 356 248 C 402 248, 434 74, 530 74" />
-    <path class="flow-path flow-accent" d="M 356 248 C 396 248, 404 126, 434 126" />
-    <path class="flow-path flow-accent" d="M 356 248 C 412 248, 444 134, 530 134" />
-    <path class="flow-path flow-accent" d="M 356 248 C 406 248, 424 190, 480 190" />
-    <!-- 5 -> 6 Converge -->
-    <path class="flow-path" d="M 480 210 C 420 270, 390 340, 364 354" />
-    <path class="flow-path" d="M 576 154 C 550 246, 440 320, 364 348" />
-    <!-- 6 -> 7 -->
-    <path class="flow-path flow-accent" d="M 364 356 L 472 356" />
-  </g>
-
-  <!-- Travelling Packets -->
-  <g id="packets">
-    <circle class="packet p-12" r="3" />
-    <circle class="packet p-23" r="3" />
-    <circle class="packet p-34" r="3" />
-    <circle class="packet p-45a" r="3" />
-    <circle class="packet p-45b" r="3" />
-    <circle class="packet p-45c" r="3" />
-    <circle class="packet p-56" r="3" />
-    <circle class="packet p-67" r="3.2" />
-  </g>
-
-  <!-- Connective Tissue Chips -->
-  <g id="connector-chips">
-    <!-- 1 -> 2: Form submit -> Zapier -->
-    <rect x="36" y="167" width="100" height="15" rx="7.5" class="chip-bg" />
-    <text x="44" y="177" class="chip-text-accent">Form submit → Zapier</text>
-    <!-- 2 in: Google Drive -->
-    <rect x="46" y="186" width="80" height="14" rx="7" class="chip-bg" />
-    <text x="61" y="195.5" class="chip-text">Google Drive</text>
-    <!-- 2 -> 3: API call -->
-    <rect x="150" y="132" width="46" height="15" rx="7.5" class="chip-bg" />
-    <text x="159" y="142" class="chip-text-accent">API call</text>
-    <!-- 3 -> 4: Make scenario -->
-    <rect x="236" y="179" width="80" height="15" rx="7.5" class="chip-bg" />
-    <text x="249" y="189" class="chip-text-accent">Make scenario</text>
-    <!-- 4 -> 5: auto-resize -->
-    <rect x="368" y="218" width="62" height="15" rx="7.5" class="chip-bg" />
-    <text x="377" y="228" class="chip-text-accent">auto-resize</text>
-    <!-- 6 -> 7: Google Drive folder -->
-    <rect x="370" y="346" width="96" height="15" rx="7.5" class="chip-bg" />
-    <text x="377" y="356" class="chip-text-accent">→ Google Drive folder</text>
-  </g>
-
-  <!-- STAGE 1: TRIGGER Brief lands -->
-  <g id="stage-1" class="node">
-    <rect x="16" y="52" width="140" height="104" rx="10" class="card-bg" />
-    <rect x="16" y="52" width="140" height="104" rx="10" class="highlight-ring" />
-    <text x="26" y="66" class="stage-num">01 · TRIGGER</text>
-    <text x="26" y="79" class="stage-title">Brief lands</text>
-    <text x="26" y="90" class="stage-copy">Shared request form</text>
-    <!-- Typing brief lines -->
-    <rect x="26" y="98" width="120" height="48" rx="5" fill="none" stroke="var(--line)" stroke-width="0.8" />
-    <rect x="33" y="106" width="88" height="4" rx="2" fill="var(--accent)" class="brief-l1" />
-    <rect x="33" y="116" width="102" height="4" rx="2" fill="var(--accent)" fill-opacity="0.7" class="brief-l2" />
-    <rect x="33" y="126" width="74" height="4" rx="2" fill="var(--accent)" fill-opacity="0.85" class="brief-l3" />
-    <text x="33" y="140" class="stage-copy">campaign_brief.form</text>
-  </g>
-
-  <!-- STAGE 2: Brand kit loaded -->
-  <g id="stage-2" class="node">
-    <rect x="16" y="208" width="140" height="110" rx="10" class="card-bg" />
-    <rect x="16" y="208" width="140" height="110" rx="10" class="highlight-ring" />
-    <text x="26" y="222" class="stage-num">02 · BRAND KIT</text>
-    <text x="26" y="235" class="stage-title">Brand kit loaded</text>
-    <text x="26" y="246" class="stage-copy">Palette, fonts &amp; logo</text>
-    <!-- Swatches popping in + font line -->
-    <circle cx="36" cy="266" r="7" fill="var(--accent)" class="sw-1" />
-    <circle cx="56" cy="266" r="7" fill="var(--accent)" class="sw-2" />
-    <circle cx="76" cy="266" r="7" fill="var(--ink)" class="sw-3" />
-    <text x="94" y="269" class="brand-text">Aa Bb</text>
-    <rect x="26" y="284" width="118" height="4" rx="2" fill="var(--accent)" class="font-line" />
-    <text x="26" y="304" class="stage-copy">Brand rules locked</text>
-  </g>
-
-  <!-- STAGE 3: Concepts generated -->
-  <g id="stage-3" class="node">
-    <rect x="196" y="52" width="160" height="114" rx="10" class="card-bg" />
-    <rect x="196" y="52" width="160" height="114" rx="10" class="highlight-ring" />
-    <text x="206" y="66" class="stage-num">03 · CONCEPTS</text>
-    <circle cx="342" cy="64" r="2.8" class="ai-pulse" />
-    <text x="206" y="79" class="stage-title">Concepts generated</text>
-
-    <!-- Three image frames sketching themselves in -->
-    <rect x="206" y="88" width="26" height="22" rx="3" fill="none" stroke="var(--accent)" stroke-width="1.2" class="frm-1" />
-    <rect x="237" y="88" width="26" height="22" rx="3" fill="none" stroke="var(--accent)" stroke-width="1.2" class="frm-2" />
-    <rect x="268" y="88" width="26" height="22" rx="3" fill="none" stroke="var(--accent)" stroke-width="1.2" class="frm-3" />
-
-    <text x="206" y="124" class="brand-text">Adobe Firefly · Midjourney</text>
-
-    <g class="ai-badge">
-      <rect x="206" y="134" width="128" height="16" rx="8" class="chip-bg" />
-      <text x="214" y="144.5" class="chip-text-accent">text-to-image · generative AI</text>
-    </g>
-  </g>
-
-  <!-- STAGE 4: Layout built -->
-  <g id="stage-4" class="node">
-    <rect x="196" y="208" width="160" height="96" rx="10" class="card-bg" />
-    <rect x="196" y="208" width="160" height="96" rx="10" class="highlight-ring" />
-    <text x="206" y="222" class="stage-num">04 · LAYOUT</text>
-    <circle cx="342" cy="220" r="2.8" class="ai-pulse" />
-    <text x="206" y="235" class="stage-title">Layout built</text>
-
-    <!-- Grid blocks snapping into place -->
-    <rect x="206" y="244" width="46" height="32" rx="4" fill="none" stroke="var(--line)" stroke-width="0.8" />
-    <rect x="210" y="248" width="18" height="10" rx="1.5" fill="var(--accent)" class="grid-b1" />
-    <rect x="231" y="248" width="17" height="10" rx="1.5" fill="var(--accent)" fill-opacity="0.6" class="grid-b2" />
-    <rect x="210" y="261" width="38" height="11" rx="1.5" fill="var(--accent)" fill-opacity="0.4" class="grid-b3" />
-
-    <text x="260" y="257" class="brand-text">Canva / Figma</text>
-    <text x="260" y="269" class="stage-copy">Template applied</text>
-  </g>
-
-  <!-- STAGE 5: Every size made (FAN-OUT of 5 variant cards) -->
-  <g id="stage-5" class="node">
-    <text x="434" y="42" class="stage-num">05 · FAN-OUT VARIANTS</text>
-    <rect x="426" y="46" width="204" height="172" rx="10" class="highlight-ring" />
-
-    <!-- 1: Post 1:1 -->
-    <g transform="translate(434, 52)">
-      <rect x="0" y="0" width="88" height="44" rx="7" class="variant-card" />
-      <rect x="7" y="8" width="18" height="18" rx="2" fill="var(--accent)" fill-opacity="0.35" class="var-box" />
-      <text x="31" y="20" class="variant-label">Post 1:1</text>
-      <text x="31" y="31" class="stage-copy">1080×1080</text>
-    </g>
-
-    <!-- 2: Story 9:16 -->
-    <g transform="translate(530, 52)">
-      <rect x="0" y="0" width="92" height="44" rx="7" class="variant-card" />
-      <rect x="8" y="6" width="12" height="22" rx="2" fill="var(--accent)" fill-opacity="0.45" class="var-box" />
-      <text x="27" y="20" class="variant-label">Story 9:16</text>
-      <text x="27" y="31" class="stage-copy">1080×1920</text>
-    </g>
-
-    <!-- 3: Banner -->
-    <g transform="translate(434, 108)">
-      <rect x="0" y="0" width="88" height="44" rx="7" class="variant-card" />
-      <rect x="7" y="14" width="22" height="10" rx="2" fill="var(--accent)" fill-opacity="0.4" class="var-box" />
-      <text x="34" y="20" class="variant-label">Banner</text>
-      <text x="34" y="31" class="stage-copy">1200×628</text>
-    </g>
-
-    <!-- 4: LinkedIn -->
-    <g transform="translate(530, 108)">
-      <rect x="0" y="0" width="92" height="44" rx="7" class="variant-card" />
-      <rect x="7" y="10" width="18" height="14" rx="2" fill="var(--accent)" fill-opacity="0.5" class="var-box" />
-      <text x="31" y="20" class="variant-label">LinkedIn</text>
-      <text x="31" y="31" class="stage-copy">1200×627</text>
-    </g>
-
-    <!-- 5: Print A4 -->
-    <g transform="translate(480, 164)">
-      <rect x="0" y="0" width="96" height="46" rx="7" class="variant-card" />
-      <rect x="8" y="8" width="14" height="20" rx="2" fill="var(--accent)" fill-opacity="0.55" class="var-box" />
-      <text x="29" y="21" class="variant-label">Print A4</text>
-      <text x="29" y="32" class="stage-copy">300 DPI PDF</text>
-    </g>
-  </g>
-
-  <!-- STAGE 6: Designer picks (Bottom Centre) -->
-  <g id="stage-6" class="node">
-    <rect x="196" y="324" width="168" height="62" rx="10" class="card-bg" />
-    <rect x="196" y="324" width="168" height="62" rx="10" class="highlight-ring" />
-    <text x="206" y="338" class="stage-num">06 · REVIEW</text>
-    <text x="206" y="351" class="stage-title">Designer picks</text>
-    <g class="ai-badge">
-      <rect x="206" y="360" width="92" height="15" rx="7.5" class="chip-bg" />
-      <text x="214" y="370" class="chip-text-accent">human-in-the-loop</text>
-    </g>
-    <circle cx="342" cy="354" r="10" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="1.2" />
-    <path d="M337.5 354 L340.5 357 L346.5 351" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="pick-tick" />
-  </g>
-
-  <!-- STAGE 7: Export pack ready (Bottom Right) -->
-  <g id="stage-7" class="node">
-    <rect x="472" y="320" width="152" height="66" rx="10" class="card-bg" />
-    <rect x="472" y="320" width="152" height="66" rx="10" class="highlight-ring" />
-    <text x="482" y="334" class="stage-num">07 · DELIVERED</text>
-    <text x="482" y="347" class="stage-title">Export pack ready</text>
-    <g transform="translate(482, 355)"><g class="pack-tile">
-      <rect x="0" y="0" width="102" height="22" rx="4" fill="var(--accent)" fill-opacity="0.14" stroke="var(--accent)" stroke-width="0.8" />
-      <text x="8" y="13.5" class="chip-text">All 5 sizes · named files</text>
-    </g></g>
-    <circle cx="603" cy="364" r="9" fill="var(--accent)" />
-    <path d="M599 364 L601.8 366.8 L607.2 361.5" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="pack-tick" />
-  </g>
-</svg>
-</div>
-            <div class="hero-stage-meta">
-              <div class="hero-stage-copy">
-                <span id="hero-stage-cat" class="cat-badge">Creative</span>
-                <h2 id="hero-stage-title">AI Automation for Graphic Design</h2>
-                <p id="hero-stage-desc">Briefs in, on-brand designs out — without the blank-canvas hours.</p>
-              </div>
-              <a id="hero-stage-link" class="btn btn-secondary" href="use-cases/graphic-design.html">See the full breakdown →</a>
+  <!-- CALCULATOR -->
+  <section id="cost">
+    <div class="wrap">
+      <p class="eyebrow">What a missed call costs</p>
+      <h2>Run your own numbers</h2>
+      <p class="lead" style="max-width:640px">No industry statistics, no made-up benchmarks — just your figures. Tell us roughly how many calls you miss and what a job is worth, and see what could be walking out the door.</p>
+      <div class="calc reveal" id="calc" style="margin-top:30px">
+        <div class="calc-grid">
+          <div>
+            <div class="field" style="margin-bottom:18px">
+              <label for="calc-calls">Calls you miss per week</label>
+              <input type="number" id="calc-calls" min="0" step="1" value="6">
+              <small>Busy signals, after-hours calls, calls while you're on a job — they all count.</small>
+            </div>
+            <div class="field" style="margin-bottom:18px">
+              <label for="calc-value">Average value of one job or booking ($)</label>
+              <input type="number" id="calc-value" min="0" step="10" value="350">
+            </div>
+            <div class="field">
+              <label for="calc-rate">Share of those callers who would have booked: <span id="calc-rate-out">30%</span></label>
+              <input type="range" id="calc-rate" min="0" max="100" step="5" value="30">
+              <small>Be as conservative as you like. Even a small share adds up.</small>
             </div>
           </div>
-
-          <p class="hero-note">This way of working is called forward deployed: we sit with your team, learn the real workflow, and ship working fixes instead of slide decks.</p>
+          <div class="calc-out" aria-live="polite">
+            <div class="calc-figure"><b id="calc-month">$0</b><span>could be lost per month</span></div>
+            <div class="calc-figure"><b id="calc-year">$0</b><span>could be lost per year</span></div>
+            <p class="muted" style="margin:0;font-size:.92rem">Your inputs, simple maths: missed calls × job value × booking share. The text-back won't save every one of these — but it only needs to save a few a month to pay for itself.</p>
+          </div>
         </div>
       </div>
-    </section>
-
-    <!-- How it works (4 steps) -->
-    <section id="how-it-works">
-      <div class="container">
-        <div class="section-header">
-          <h2>How it works</h2>
-        </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>1. We embed and observe</h3>
-            <p>We sit with your team and map the work they repeat every day: the copying, chasing, reformatting and re-typing.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>2. We pick the worst bottleneck</h3>
-            <p>Together we choose the one workflow that wastes the most time or causes the most errors.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>3. We build a micro-solution</h3>
-            <p>A small AI tool or automated workflow, built for that one job, using the tools your team already uses.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-num">04</span>
-            <h3>4. Your team checks, we refine</h3>
-            <p>A human always reviews the output. We tune it until it fits how your team actually works.</p>
-          </article>
-        </div>
-        <a href="how-it-works.html" class="text-link">See how it works in detail →</a>
-      </div>
-    </section>
-
-    <!-- Tools wall -->
-    <section id="tools">
-      <div class="container">
-        <div class="section-header">
-          <h2>Tools and models we build with.</h2>
-          <p>We are tool-agnostic. We build with the AI models and the software your team already uses, and we pick what fits the job.</p>
-        </div>
-        <div class="tools-wall">
-          <span class="tool-mark">OpenAI</span>
-          <span class="tool-mark">Claude</span>
-          <span class="tool-mark">Gemini</span>
-          <span class="tool-mark">Meta</span>
-          <span class="tool-mark">Mistral</span>
-          <span class="tool-mark">Microsoft Copilot</span>
-          <span class="tool-mark">Perplexity</span>
-          <span class="tool-mark">Midjourney</span>
-          <span class="tool-mark">Runway</span>
-          <span class="tool-mark">Adobe Firefly</span>
-          <span class="tool-mark">Canva</span>
-          <span class="tool-mark">Figma</span>
-          <span class="tool-mark">ElevenLabs</span>
-          <span class="tool-mark">HeyGen</span>
-          <span class="tool-mark">HubSpot</span>
-          <span class="tool-mark">Salesforce</span>
-          <span class="tool-mark">Zapier</span>
-          <span class="tool-mark">Make</span>
-          <span class="tool-mark">n8n</span>
-          <span class="tool-mark">Notion</span>
-          <span class="tool-mark">Airtable</span>
-        </div>
-        <p class="disclaimer">Enablly is independent — naming a tool means we build with it, not that we are endorsed by or partnered with its maker.</p>
-      </div>
-    </section>
-
-    <!-- Capabilities -->
-    <section id="capabilities">
-      <div class="container">
-        <div class="section-header">
-          <h2>How the technology works, in plain words.</h2>
-        </div>
-        <div class="cap-grid">
-          <div class="cap-item"><strong>Agentic AI</strong> — Instead of one question and one answer, AI agents carry a small job from start to finish: gather, draft, check, hand over.</div>
-          <div class="cap-item"><strong>Multi-agent orchestration</strong> — Several agents split a bigger workflow between them, each doing the stage it is best at, like a small team.</div>
-          <div class="cap-item"><strong>Large language models (LLMs)</strong> — The technology behind tools like ChatGPT and Claude. It reads, writes and reasons over text — the raw material of most office work.</div>
-          <div class="cap-item"><strong>Retrieval-augmented generation (RAG)</strong> — The AI answers from your documents and data, not from guesswork, so outputs match your facts and your wording.</div>
-          <div class="cap-item"><strong>Tool calling and MCP</strong> — The AI can use your actual software — CRM, inbox, spreadsheets, store — instead of just talking about it.</div>
-          <div class="cap-item"><strong>Copilots</strong> — AI assistance inside the tools your team already opens every day, helping while they work.</div>
-          <div class="cap-item"><strong>Computer vision</strong> — AI that reads images and documents: product photos, invoices, receipts, screenshots.</div>
-          <div class="cap-item"><strong>Speech-to-text and voice</strong> — Meetings and voice notes become text that can be summarised, searched and acted on.</div>
-          <div class="cap-item"><strong>Text-to-image and video</strong> — New visuals and clips generated and adapted for designs, posts and listings.</div>
-          <div class="cap-item"><strong>Evals and guardrails</strong> — Every build is tested against real examples and fenced with rules, so it stays accurate and on-brand.</div>
-          <div class="cap-item"><strong>Human-in-the-loop</strong> — A person checks the important outputs before anything reaches a customer. Always.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq">
-      <div class="container">
-        <div class="section-header">
-          <h2>FAQ</h2>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>What does an AI automation specialist actually do?</summary>
-            <p>We find the repetitive, manual work inside a team — copying data, drafting the same documents, chasing updates, cleaning lists — and build small AI tools that do that work, with a human checking the results. You keep the judgement calls; the machines take the repetition.</p>
-          </details>
-          <details class="faq-item">
-            <summary>What does "forward deployed" mean?</summary>
-            <p>It means we work inside your team while we build, not from outside. We learn the real workflow first, then build for it. It is how the solution ends up fitting your day instead of forcing your day to fit the solution.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Do you replace our staff or our existing tools?</summary>
-            <p>Neither. The micro-solutions plug into the tools you already use and take the repetitive parts off your people's plates. Your team keeps the decisions, the relationships and the final say.</p>
-          </details>
-          <details class="faq-item">
-            <summary>How big is a typical project?</summary>
-            <p>Deliberately small. One workflow at a time — a micro-solution. It proves itself in daily use, then we pick the next bottleneck together.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Is our company data safe?</summary>
-            <p>Builds run inside your accounts and permissions wherever possible, outputs are human-checked, and guardrails limit what the AI can touch. We scope data access with you before anything is built.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Which tools and AI models do you work with?</summary>
-            <p>Most major ones — see the list above. We are independent and tool-agnostic, so the choice follows your stack and the job, not our partnerships.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <h2>Tell us the task your team repeats every day.</h2>
-          <p>One workflow is all we need to start. Book a scoping call and we will map it with you — where the time goes, what an AI micro-solution would look like, and what it would take off your team's plate.</p>
-          <a href="#contact" class="btn btn-primary" data-cta>Book a scoping call</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© Enablly. AI automation specialists for everyday business work.</p>
     </div>
-  </footer>
+  </section>
 
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/main.js"></script>
+  <!-- PRICING -->
+  <section class="section-alt" id="pricing">
+    <div class="wrap" style="text-align:center">
+      <p class="eyebrow">Pricing</p>
+      <h2>One price. No surprises.</h2>
+      <div>
+        <div class="toggle" role="group" aria-label="Choose pricing region">
+          <button type="button" data-region-btn="us" aria-pressed="true">US</button>
+          <button type="button" data-region-btn="au" aria-pressed="false">Australia</button>
+        </div>
+      </div>
+      <div class="card price-card reveal">
+        <p class="muted" style="margin:0">Missed-call text-back, set up on your number</p>
+        <p class="price-big"><span data-price-setup data-us="US$199" data-au="A$299">US$199</span> <small>one-off setup</small></p>
+        <p class="price-big"><span data-price-setup data-us="US$99" data-au="A$149">US$99</span> <small>per month</small></p>
+        <ul class="price-list">
+          <li>Works on your existing business number</li>
+          <li>Text-back message written with you, in your voice</li>
+          <li>Replies routed to where your team already works</li>
+          <li>Set up done for you — you just approve the wording</li>
+          <li>Cancel anytime; no long contract</li>
+        </ul>
+        <a class="btn" href="mailto:chris@sales.enablly.com?subject=Missed-call%20text-back%20enquiry">Start with an email</a>
+        <p class="muted" data-region-note style="margin-top:14px;font-size:.92rem">Prices in US dollars (US$), for US businesses.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:820px">
+      <p class="eyebrow">FAQ</p>
+      <h2>Straight answers</h2>
+      <div style="margin-top:28px">
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do I need a new phone number or a new phone system?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">No. The text-back is set up on the business number you already advertise. Your customers see a text from the number they just called — nothing new to learn or install on their side either.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What does the customer actually receive?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">A short text, sent within seconds of the missed call, in wording we write with you: an apology for missing them and an invitation to say what they need by text. Their reply comes back to you like any other message, so your team handles the conversation from there.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Is a robot going to talk to my customers?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">No. The only automated part is that first text-back, so the customer knows they've been heard. Everything after that is you and your team, replying as people. That's deliberate — the goal is to start the conversation, not replace it.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">How long does setup take?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">Most of the work is ours: connecting the number, agreeing the message wording with you, and testing it end to end. You approve the wording before anything goes live. Email us and we'll tell you honestly what your setup involves before you pay anything.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What if it doesn't work for my business?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">The monthly plan runs month to month — you can cancel anytime, and the setup is a one-off. Use the calculator above with your own numbers first: if the maths doesn't make sense for you, don't buy it.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Who am I actually dealing with?<span class="chev">▾</span></button>
+          <div class="faq-a"><div class="faq-a-inner">Enablly is a small agency run by Adam Lau. You email Chris at chris@sales.enablly.com, and a person reads and replies to every message. No call centres, no ticket queues. More on the <a href="about.html">About page</a>.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section-alt" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get started</p>
+      <h2>One email is the whole front door</h2>
+      <p class="lead" style="max-width:640px">Tell us your business name and the number your customers call. We'll reply with what your setup involves and what it costs — in plain terms, before you commit to anything.</p>
+      <p style="margin:22px 0"><a class="btn" href="mailto:chris@sales.enablly.com?subject=Missed-call%20text-back%20enquiry">Email chris@sales.enablly.com</a></p>
+      <form class="form" id="contact-form">
+        <div class="field">
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-business">Business name</label>
+          <input id="cf-business" name="business" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="cf-phone">The number your customers call</label>
+          <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="cf-message">Anything we should know?</label>
+          <textarea id="cf-message" name="message" rows="4" placeholder="e.g. We miss most calls after 5pm and on weekends."></textarea>
+        </div>
+        <div>
+          <button class="btn" type="submit">Send via your email app</button>
+          <p class="muted" style="font-size:.9rem;margin-top:10px">This form opens your own email app with the message addressed to chris@sales.enablly.com and filled in — a static website can't receive forms directly, and we won't pretend otherwise.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">enablly<span>.</span></a>
+      <p><small>Missed-call text-back for home services and clinics.<br>Plus ads audits, lead-gen systems, lead lists and review engines — see <a href="services.html">Services</a>.</small></p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="fde.html">FDE</a>
+      <a href="about.html">About</a>
+      <a href="mailto:chris@sales.enablly.com">chris@sales.enablly.com</a>
+    </nav>
+  </div>
+  <div class="wrap"><small>© <span id="year">2026</span> Enablly. All rights reserved.</small></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
