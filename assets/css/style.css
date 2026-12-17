@@ -1,0 +1,175 @@
+/* Enablly — shared styles. No frameworks, no webfonts. System font stack only. */
+:root{
+  --bg:#0b0f14;
+  --bg-2:#0e141d;
+  --surface:#131c28;
+  --surface-2:#182435;
+  --line:#223146;
+  --text:#e8eef5;
+  --muted:#9db0c3;
+  --accent:#2dd4bf;
+  --accent-ink:#04241f;
+  --danger:#f87171;
+  --radius:16px;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%}
+a{color:var(--accent)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,6vw,3.4rem)}
+h2{font-size:clamp(1.6rem,4.5vw,2.4rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.muted{color:var(--muted)}
+.lead{font-size:1.15rem;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--accent);margin:0 0 .8em}
+section{padding:64px 0}
+.section-alt{background:var(--bg-2)}
+
+/* Buttons */
+.btn{
+  display:inline-block;background:var(--accent);color:var(--accent-ink);
+  font-weight:700;text-decoration:none;padding:.85em 1.5em;border-radius:999px;
+  border:2px solid var(--accent);transition:transform .15s ease,background .15s ease,color .15s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--accent)}
+.btn-ghost:hover{background:rgba(45,212,191,.12)}
+.btn-sm{padding:.55em 1.1em;font-size:.95rem}
+
+/* Header / nav */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(11,15,20,.92);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:20px;padding:14px 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.3rem;color:var(--text);text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:18px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-links a{color:var(--text);text-decoration:none;font-weight:600;font-size:.98rem}
+.nav-links a:hover{color:var(--accent)}
+.nav-links a.btn{color:var(--accent-ink)}
+.nav-links a.btn:hover{color:var(--accent-ink)}
+
+/* Hero */
+.hero{padding:72px 0 56px;background:radial-gradient(900px 480px at 85% -10%,rgba(45,212,191,.14),transparent 60%),var(--bg)}
+.hero-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.hero-note{font-size:.92rem;color:var(--muted);margin-top:14px}
+.hero-visual{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.hero-visual figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:.82rem;color:var(--muted)}
+.hero-visual figcaption b{color:var(--text)}
+
+/* Cards / grids */
+.grid{display:grid;gap:20px}
+@media(min-width:720px){.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card h3{margin-top:14px}
+.card p:last-child{margin-bottom:0}
+.icon-badge{width:56px;height:56px;border-radius:14px;background:var(--surface-2);display:flex;align-items:center;justify-content:center}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:.95rem;margin-bottom:12px}
+
+/* Pricing */
+.toggle{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px;margin-bottom:28px}
+.toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;padding:.45em 1.2em;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.price-card{max-width:560px;margin:0 auto;text-align:center}
+.price-big{font-size:2.6rem;font-weight:800;letter-spacing:-.02em}
+.price-big small{font-size:1rem;color:var(--muted);font-weight:600}
+.price-list{list-style:none;padding:0;margin:20px 0;text-align:left}
+.price-list li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid var(--line)}
+.price-list li:last-child{border-bottom:0}
+.price-list li::before{content:"✓";position:absolute;left:2px;color:var(--accent);font-weight:800}
+
+/* Calculator */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.calc-grid{display:grid;gap:22px}
+@media(min-width:820px){.calc-grid{grid-template-columns:1fr 1fr}}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field small{display:block;color:var(--muted);margin-top:4px}
+.field input[type="number"]{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:.7em .9em;font:inherit}
+.field input[type="range"]{width:100%;accent-color:var(--accent)}
+.calc-out{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.calc-figure{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.calc-figure b{display:block;font-size:1.7rem;letter-spacing:-.02em;color:var(--accent)}
+.calc-figure span{color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;color:var(--text);font:inherit;font-weight:700;padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq-q .chev{color:var(--accent);transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.faq-a-inner{padding:0 20px 18px;color:var(--muted)}
+
+/* Contact form */
+.form{display:grid;gap:16px;max-width:640px}
+.form input,.form textarea,.form select{
+  width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  color:var(--text);padding:.7em .9em;font:inherit;
+}
+.form label{font-weight:700;display:block;margin-bottom:6px}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);padding:36px 0;background:var(--bg-2)}
+.footer-grid{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap}
+.footer-links a{color:var(--muted);text-decoration:none}
+.footer-links a:hover{color:var(--accent)}
+.site-footer small{color:var(--muted)}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- SVG animations (CSS only, lightweight) ---------- */
+@keyframes ring-shake{0%,100%{transform:rotate(0)}10%{transform:rotate(-12deg)}20%{transform:rotate(11deg)}30%{transform:rotate(-9deg)}40%{transform:rotate(7deg)}50%{transform:rotate(0)}}
+@keyframes wave-pulse{0%{opacity:.9;transform:scale(.55)}70%{opacity:0;transform:scale(1.25)}100%{opacity:0}}
+@keyframes win-a{0%{opacity:0}6%,30%{opacity:1}38%,100%{opacity:0}}
+@keyframes win-b{0%,24%{opacity:0}32%,56%{opacity:1}64%,100%{opacity:0}}
+@keyframes win-c{0%,48%{opacity:0;transform:translateY(10px)}56%,80%{opacity:1;transform:translateY(0)}88%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes win-d{0%,72%{opacity:0}80%,96%{opacity:1}100%{opacity:0}}
+@keyframes draw-check{0%,74%{stroke-dashoffset:60;opacity:0}78%{opacity:1}90%,96%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:60;opacity:0}}
+@keyframes typing-dot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
+@keyframes float-y{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bar-grow{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@keyframes dash-move{to{stroke-dashoffset:-24}}
+@keyframes spin-slow{to{transform:rotate(360deg)}}
+
+/* Hero sequence: one 8s loop, four stages.
+   s1 incoming call (0–38%) → s2 missed (24–64%) → s3 text-back (48–88%) → s4 booked (72–100%). */
+.hero-stage{opacity:0}
+.hero-stage.s1{animation:win-a 8s ease-in-out infinite}
+.hero-stage.s2{animation:win-b 8s ease-in-out infinite}
+.hero-stage.s3{animation:win-c 8s ease-in-out infinite}
+.hero-stage.s4{animation:win-d 8s ease-in-out infinite}
+.hero-check{stroke-dasharray:60;stroke-dashoffset:60;opacity:0;animation:draw-check 8s ease-in-out infinite}
+.phone-ring{transform-origin:60px 62px;animation:ring-shake 1.6s ease-in-out infinite}
+.wave{transform-origin:center;transform-box:fill-box;animation:wave-pulse 1.8s ease-out infinite}
+.wave.w2{animation-delay:.45s}
+.typing circle{animation:typing-dot 1.2s ease-in-out infinite}
+.typing circle:nth-child(2){animation-delay:.15s}
+.typing circle:nth-child(3){animation-delay:.3s}
+.floaty{animation:float-y 3.2s ease-in-out infinite}
+.bar{transform-origin:bottom;transform-box:fill-box;animation:bar-grow 1.4s ease both}
+.reveal.in .bar{animation-play-state:running}
+.flow-line{stroke-dasharray:6 6;animation:dash-move 1.2s linear infinite}
+.gear{transform-origin:center;transform-box:fill-box;animation:spin-slow 9s linear infinite}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero-stage{opacity:1}
+  .hero-check{stroke-dashoffset:0;opacity:1}
+}
