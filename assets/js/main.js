@@ -27,10 +27,96 @@
     }
   }
 
+  // Every "Book a scoping call" button ([data-cta]) points to CALENDAR_URL (config.js).
+  // If the booking link is still the placeholder, fall back to the homepage contact
+  // section so nobody lands on a broken link.
   function initCTAs() {
-    const url = window.CTA_URL || "#contact";
+    const raw = window.CALENDAR_URL || "";
+    const isPlaceholder = !raw || raw.indexOf("REPLACE-WITH") !== -1;
+    const onHome = !!document.getElementById("intake-form");
+    const url = isPlaceholder ? (onHome ? "#contact" : "index.html#contact") : raw;
     document.querySelectorAll("[data-cta]").forEach((el) => {
       el.setAttribute("href", url);
+      if (!isPlaceholder) {
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
+    });
+
+    // Secondary WhatsApp link — final CTA section on the homepage only.
+    const waUrl = window.CTA_URL || "";
+    document.querySelectorAll("[data-wa]").forEach((el) => {
+      if (waUrl) {
+        el.setAttribute("href", waUrl);
+      } else {
+        el.closest(".cta-alt")?.remove();
+      }
+    });
+  }
+
+  // Intake form (final CTA section).
+  // - If FORM_ENDPOINT (config.js) is set: POST the three fields there.
+  // - While FORM_ENDPOINT is empty: open a prefilled email to chris@sales.enablly.com.
+  function initIntakeForm() {
+    const form = document.getElementById("intake-form");
+    if (!form) return;
+    const status = document.getElementById("intake-status");
+    const MAIL_TO = "chris@sales.enablly.com";
+
+    function setStatus(msg) {
+      if (status) status.textContent = msg;
+    }
+
+    function openEmail(task, hours, tools) {
+      const subject = "Workflow to automate";
+      const body = [
+        "The task your team repeats: " + task,
+        "Hours a week it takes: " + hours,
+        "Tools you use: " + tools,
+      ].join("\n");
+      window.location.href =
+        "mailto:" + MAIL_TO +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+
+      const data = new FormData(form);
+      const task = String(data.get("task") || "").trim();
+      const hours = String(data.get("hours") || "").trim();
+      const tools = String(data.get("tools") || "").trim();
+      const endpoint = (window.FORM_ENDPOINT || "").trim();
+
+      // Not connected yet: email fallback.
+      if (!endpoint) {
+        openEmail(task, hours, tools);
+        setStatus("Your email app should open with your answers filled in. Just press send.");
+        return;
+      }
+
+      // Connected: POST the fields to the endpoint.
+      const btn = form.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      setStatus("Sending…");
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: data,
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        form.reset();
+        setStatus("Thanks — we've got it and will reply soon.");
+      } catch (_) {
+        // If the endpoint fails, fall back to email so the request isn't lost.
+        setStatus("That didn't send, so we've opened an email with your answers instead.");
+        openEmail(task, hours, tools);
+      } finally {
+        if (btn) btn.disabled = false;
+      }
     });
   }
 
@@ -243,10 +329,11 @@
       if (prefersReducedMotion || isHovered || document.hidden || tabs.length < 2) return;
       autoTimer = setTimeout(() => {
         autoTimer = null;
-        const candidates = Array.from(tabs).filter((t) => t.getAttribute("data-slug") !== activeSlug);
-        if (!candidates.length) return;
-        const nextTab = candidates[Math.floor(Math.random() * candidates.length)];
-        selectTab(nextTab);
+        // Advance in tab order (Reports → CRM → …) so the ops examples lead.
+        const list = Array.from(tabs);
+        const idx = list.findIndex((t) => t.getAttribute("data-slug") === activeSlug);
+        const nextTab = list[(idx + 1) % list.length];
+        if (nextTab) selectTab(nextTab);
       }, LOOP_MS);
     }
 
@@ -303,8 +390,11 @@
   document.addEventListener("DOMContentLoaded", () => {
     initTheme();
     initCTAs();
+    initIntakeForm();
     initHeroShowcase();
     initAnimations();
-    initWhatsAppFloat();
+    // Floating WhatsApp button disabled: WhatsApp now appears only as the secondary
+    // link in the homepage's final CTA section. Re-enable by uncommenting.
+    // initWhatsAppFloat();
   });
 })();
