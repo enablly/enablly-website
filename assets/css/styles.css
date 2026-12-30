@@ -1094,3 +1094,46 @@ section {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Pickaxe: UC1 Website Analyzer (inline card) ===== */
+.eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+#deployment-aedaa43b-1989-44a0-b2af-992b2e0db94c {
+  width: 100%;
+  min-height: 560px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+#deployment-aedaa43b-1989-44a0-b2af-992b2e0db94c .pxe-relative.pxe-top-0.pxe-w-full {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* ===== Pickaxe: UC2 concierge, bottom-left (.wa-float keeps bottom-right) ===== */
+#deployment-5e7e9fa5-32a3-4519-8cdf-79d468563695 button.pxe-fixed.pxe-rounded-full {
+  position: fixed !important;
+  left: 20px !important;
+  right: auto !important;
+  bottom: 20px !important;
+  z-index: 89 !important;
+}
+
+#deployment-5e7e9fa5-32a3-4519-8cdf-79d468563695 div.pxe-fixed.pxe-transition-h {
+  position: fixed !important;
+  left: 20px !important;
+  right: auto !important;
+  bottom: 100px !important;
+  z-index: 89 !important;
+  transform-origin: bottom left !important;
+}
